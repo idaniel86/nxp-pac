@@ -1,4 +1,4 @@
-# MCXN23XRM Rev. 4, 39.6.1; MCXNP184M150F70RM Rev. 7, 53.6.1.
+# MCXN23XRM Rev. 4, 39.6.1; MCXNP184M150F70RM Rev. 7, 53.6.1; MCXAP100M96FS6RM Rev. 7, 29.6.1; MCXAP64M96FS3RM Rev. 7, 29.6.1.
 # N OSEVENT_CTRL[3] is reserved; A retains DEBUG_EN and reset 8.
 block/Ostimer:
   description: OS Event Timer.
@@ -44,11 +44,17 @@ block/Ostimer:
     byte_offset: 12
     access: Read
     fieldset: CaptureH
+  # Every MCXA except A13x/A14x/A15x (MCXAP100M96FS6RM, MCXAP64M96FS3RM).
   - name: match_l
-    only_in: '^MCXA.*$'
+    only_in: '^MCXA(1[78][0-9]|[2-9][0-9]{2})$'
     description: Local Match Low for CPU.
     byte_offset: 16
     fieldset: MatchL
+  - name: match_l
+    only_in: '^MCXA1[345][0-9]$'
+    description: Local Match Low for CPU.
+    byte_offset: 16
+    fieldset: MatchLA1
   - name: match_l
     only_in: '^MCXN(235|236|246|247|526|527|536|537|546|547|556|557|946|947)$'
     description: 'Local Match Low for CPU. Write Gray-encoded MATCH_L before MATCH_H. Do not start another pair until MATCH_WR_RDY is low (transfer complete). Each CPU accesses its own match pair at the same addresses. The match pair resets on system reset, not module software reset.'
@@ -107,8 +113,18 @@ fieldset/MatchH:
     bit_size: 10
 # Preserve A's implicit MatchL constructor default rather than filling its gap.
 fieldset/MatchL:
-  only_in: '^MCXA.*$'
+  only_in: '^MCXA(1[78][0-9]|[2-9][0-9]{2})$'
   description: Local Match Low for CPU.
+  fields:
+  - name: match_value
+    description: EVTimer Match Value.
+    bit_offset: 0
+    bit_size: 32
+# MCXAP100M96FS6RM Rev. 7 and MCXAP64M96FS3RM Rev. 7, 29.6.1.6: MATCH_L resets to all ones.
+fieldset/MatchLA1:
+  only_in: '^MCXA1[345][0-9]$'
+  description: Local Match Low for CPU.
+  reset_value: 0xffffffff
   fields:
   - name: match_value
     description: EVTimer Match Value.

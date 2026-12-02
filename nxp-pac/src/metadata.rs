@@ -167,4 +167,4 @@ pub struct NamedGate {
 
 pub use _extensions::{DIRECT_SIGNALS, NAMED_GATES, RESET_GATES};
 pub use _generated::*;
-pub use meta_peripherals::META_PERIPHERALS;
+pub use meta_peripherals::{META_PERIPHERALS, META_PERIPHERAL_NAMES};

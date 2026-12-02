@@ -14220,7 +14220,8 @@
       "name": "OSTIMER0",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "OsTimerConfig"
       },
       "address": "0x400AD000",
       "block": "mcx/a/a1/small/OSTIMER::Ostimer",
@@ -15062,7 +15063,7 @@
         "reset": "mrcc_glb_rst0"
       },
       "address": "0x400BD000",
-      "block": "mcx/a/a1/small/PORT::Port1",
+      "block": "mcx/a/a1/small/PORT::Port",
       "module": "PORT",
       "signals": [],
       "pac_only": false
@@ -15074,7 +15075,7 @@
         "reset": "mrcc_glb_rst0"
       },
       "address": "0x400BE000",
-      "block": "mcx/a/a1/small/PORT::Port2",
+      "block": "mcx/a/a1/small/PORT::Port",
       "module": "PORT",
       "signals": [],
       "pac_only": false
@@ -15086,7 +15087,7 @@
         "reset": "mrcc_glb_rst1"
       },
       "address": "0x400BF000",
-      "block": "mcx/a/a1/small/PORT::Port3",
+      "block": "mcx/a/a1/small/PORT::Port",
       "module": "PORT",
       "signals": [],
       "pac_only": false

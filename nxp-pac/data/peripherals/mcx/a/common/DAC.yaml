@@ -52,7 +52,9 @@ block/Dac:
     description: Periodic Trigger Control.
     byte_offset: 44
     fieldset: Pcr
+  # MCXAP100M96FS6RM Rev. 7, 44.7.1.1: A15x DAC ends at PCR (2Ch), no TST.
   - name: tst
+    only_in: '^MCXA(1[78][0-9]|[2-9][0-9]{2})$'
     description: Test Control Register.
     byte_offset: 48
     fieldset: Tst
@@ -240,6 +242,7 @@ fieldset/Tcr:
     bit_offset: 0
     bit_size: 1
 fieldset/Tst:
+  only_in: '^MCXA(1[78][0-9]|[2-9][0-9]{2})$'
   description: Test Control Register.
   fields:
   - name: opt_mux_en

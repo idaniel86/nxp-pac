@@ -18153,7 +18153,8 @@
       "name": "DAC0",
       "gate": {
         "enable": "mrcc_glb_cc1",
-        "reset": "mrcc_glb_rst1"
+        "reset": "mrcc_glb_rst1",
+        "config": "DacConfig"
       },
       "address": "0x400B4000",
       "block": "mcx/a/a1/DAC::Dac",
@@ -18169,7 +18170,7 @@
           ]
         }
       ],
-      "pac_only": true,
+      "pac_only": false,
       "dma_muxing": [
         {
           "signal": "DAC0FifoRequest",
@@ -18233,7 +18234,7 @@
     {
       "name": "PORT1",
       "address": "0x400BD000",
-      "block": "mcx/a/a1/PORT::Port1",
+      "block": "mcx/a/a1/PORT::Port",
       "module": "PORT",
       "signals": [],
       "pac_only": false,
@@ -18245,7 +18246,7 @@
     {
       "name": "PORT2",
       "address": "0x400BE000",
-      "block": "mcx/a/a1/PORT::Port2",
+      "block": "mcx/a/a1/PORT::Port",
       "module": "PORT",
       "signals": [],
       "pac_only": false,
@@ -18257,7 +18258,7 @@
     {
       "name": "PORT3",
       "address": "0x400BF000",
-      "block": "mcx/a/a1/PORT::Port3",
+      "block": "mcx/a/a1/PORT::Port",
       "module": "PORT",
       "signals": [],
       "gate": {
@@ -18269,7 +18270,7 @@
     {
       "name": "PORT4",
       "address": "0x400C0000",
-      "block": "mcx/a/a1/PORT::Port4",
+      "block": "mcx/a/a1/PORT::Port",
       "module": "PORT",
       "signals": [],
       "pac_only": false,
