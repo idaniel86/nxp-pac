@@ -374,10 +374,22 @@ fieldset/MpHrs:
 fieldset/MpInt:
   description: Management Page Interrupt Request Status.
   fields:
+  # One bit per channel: 8 on MCXA14x/A15x, 4 on A13x/A142/A143/A152/A153.
   - name: int
+    only_in: '^(MCXA(1[78][0-9]|[2-9][0-9]{2})|MCXN[0-9]+)$'
     description: Interrupt Request Status.
     bit_offset: 0
     bit_size: 12
+  - name: int
+    only_in: '^MCXA1(4[456]|5[456])$'
+    description: Interrupt Request Status.
+    bit_offset: 0
+    bit_size: 8
+  - name: int
+    only_in: '^MCXA1[345][23]$'
+    description: Interrupt Request Status.
+    bit_offset: 0
+    bit_size: 4
 
 # MCXN23x RM Rev. 4, 16.1.2 and 16.6.1; MCXN RM Rev. 7, 23.1.1 and 23.6.1-2.
 # DMA1 on N235/N236 has eight channels; the other N controllers have sixteen.

@@ -223,7 +223,9 @@ fieldset/ChSbr:
       description: Master ID.
       bit_offset: 0
       bit_size: 4
+    # SEC and ATTR are reserved on MCXA13x/A14x/A15x (MCXAP100M96FS6RM, MCXAP64M96FS3RM).
     - name: sec
+      only_in: '^(MCXA(1[78][0-9]|[2-9][0-9]{2})|MCXN[0-9]+)$'
       description: "Security Level.\n\nRaw bit values: false (0) = NonsecureProtection: Nonsecure protection level for DMA transfers.; true (1) = SecureProtection: Secure protection level for DMA transfers."
       bit_offset: 14
       bit_size: 1
@@ -236,6 +238,7 @@ fieldset/ChSbr:
       bit_offset: 16
       bit_size: 1
     - name: attr
+      only_in: '^(MCXA(1[78][0-9]|[2-9][0-9]{2})|MCXN[0-9]+)$'
       description: Attribute Output.
       bit_offset: 17
       bit_size: 4
@@ -281,10 +284,22 @@ fieldset/TcdBiterElinkyes:
       description: Starting Major Iteration Count.
       bit_offset: 0
       bit_size: 9
+    # Channel number width: 3 bits on MCXA14x/A15x (8 channels), 2 bits on A13x/A142/A143/A152/A153 (4 channels).
     - name: linkch
+      only_in: '^(MCXA(1[78][0-9]|[2-9][0-9]{2})|MCXN[0-9]+)$'
       description: Link Channel Number.
       bit_offset: 9
       bit_size: 4
+    - name: linkch
+      only_in: '^MCXA1(4[456]|5[456])$'
+      description: Link Channel Number.
+      bit_offset: 9
+      bit_size: 3
+    - name: linkch
+      only_in: '^MCXA1[345][23]$'
+      description: Link Channel Number.
+      bit_offset: 9
+      bit_size: 2
     - name: elink
       description: Enable Link.
       bit_offset: 15
@@ -309,10 +324,22 @@ fieldset/TcdCiterElinkyes:
       description: Current Major Iteration Count.
       bit_offset: 0
       bit_size: 9
+    # Channel number width: 3 bits on MCXA14x/A15x (8 channels), 2 bits on A13x/A142/A143/A152/A153 (4 channels).
     - name: linkch
+      only_in: '^(MCXA(1[78][0-9]|[2-9][0-9]{2})|MCXN[0-9]+)$'
       description: Minor Loop Link Channel Number.
       bit_offset: 9
       bit_size: 4
+    - name: linkch
+      only_in: '^MCXA1(4[456]|5[456])$'
+      description: Minor Loop Link Channel Number.
+      bit_offset: 9
+      bit_size: 3
+    - name: linkch
+      only_in: '^MCXA1[345][23]$'
+      description: Minor Loop Link Channel Number.
+      bit_offset: 9
+      bit_size: 2
     - name: elink
       description: Enable Link.
       bit_offset: 15
@@ -353,10 +380,22 @@ fieldset/TcdCsr:
       description: Enable Store Destination Address.
       bit_offset: 7
       bit_size: 1
+    # Channel number width: 3 bits on MCXA14x/A15x (8 channels), 2 bits on A13x/A142/A143/A152/A153 (4 channels).
     - name: majorlinkch
+      only_in: '^(MCXA(1[78][0-9]|[2-9][0-9]{2})|MCXN[0-9]+)$'
       description: Major Loop Link Channel Number.
       bit_offset: 8
       bit_size: 4
+    - name: majorlinkch
+      only_in: '^MCXA1(4[456]|5[456])$'
+      description: Major Loop Link Channel Number.
+      bit_offset: 8
+      bit_size: 3
+    - name: majorlinkch
+      only_in: '^MCXA1[345][23]$'
+      description: Major Loop Link Channel Number.
+      bit_offset: 8
+      bit_size: 2
     - name: bwc
       description: Bandwidth Control.
       bit_offset: 14
