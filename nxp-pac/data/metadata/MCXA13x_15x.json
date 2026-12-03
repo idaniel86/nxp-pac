@@ -163,10 +163,10 @@
   "nvic_prio_bits": 3,
   "interrupts": {
     "CMC": 1,
-    "DMA_CH0": 2,
-    "DMA_CH1": 3,
-    "DMA_CH2": 4,
-    "DMA_CH3": 5,
+    "DMA0_CH0": 2,
+    "DMA0_CH1": 3,
+    "DMA0_CH2": 4,
+    "DMA0_CH3": 5,
     "ERM0_SINGLE_BIT": 10,
     "ERM0_MULTI_BIT": 11,
     "FMU0": 12,
@@ -5217,18 +5217,16 @@
         "bit": "dma"
       },
       "address": "0x40080000",
-      "block": "mcx/a/a1/small/DMA::Dma4",
+      "block": "mcx/a/a1/small/DMA::DMA4",
       "module": "DMA",
-      "signals": [],
-      "pac_only": true
+      "signals": []
     },
     {
       "name": "EDMA_TCD0",
       "address": "0x40081000",
-      "block": "mcx/a/a1/small/EDMA_TCD::Tcd4",
+      "block": "mcx/a/a1/small/EDMA_TCD::TCD4",
       "module": "EDMA_TCD",
-      "signals": [],
-      "pac_only": true
+      "signals": []
     },
     {
       "name": "AOI0",
