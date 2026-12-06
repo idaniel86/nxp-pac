@@ -9613,7 +9613,8 @@
       "name": "LPUART0",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x4009F000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -9776,7 +9777,8 @@
       "name": "LPUART0",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x4009F000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -9939,7 +9941,8 @@
       "name": "LPUART1",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A0000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10095,7 +10098,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART1Rx",
@@ -10114,7 +10116,8 @@
       "name": "LPUART1",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A0000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10274,7 +10277,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART1Rx",
@@ -10293,7 +10295,8 @@
       "name": "LPUART2",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A1000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10453,7 +10456,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART2Rx",
@@ -10472,7 +10474,8 @@
       "name": "LPUART2",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A1000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10604,7 +10607,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART2Rx",
