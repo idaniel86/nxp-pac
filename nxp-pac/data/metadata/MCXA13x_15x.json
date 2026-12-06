@@ -9620,7 +9620,8 @@
       "name": "LPUART0",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x4009F000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -9662,91 +9663,6 @@
             {
               "pin": "P2_0",
               "alt": 2
-            }
-          ]
-        },
-        {
-          "name": "TRIG",
-          "pins": [
-            {
-              "pin": "P1_0",
-              "alt": 1
-            },
-            {
-              "pin": "P1_1",
-              "alt": 1
-            },
-            {
-              "pin": "P1_13",
-              "alt": 1
-            },
-            {
-              "pin": "P1_31",
-              "alt": 1
-            },
-            {
-              "pin": "P1_6",
-              "alt": 1
-            },
-            {
-              "pin": "P2_0",
-              "alt": 1
-            },
-            {
-              "pin": "P2_1",
-              "alt": 1
-            },
-            {
-              "pin": "P2_13",
-              "alt": 1
-            },
-            {
-              "pin": "P2_2",
-              "alt": 1
-            },
-            {
-              "pin": "P2_3",
-              "alt": 1
-            },
-            {
-              "pin": "P2_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_0",
-              "alt": 1
-            },
-            {
-              "pin": "P3_1",
-              "alt": 1
-            },
-            {
-              "pin": "P3_10",
-              "alt": 1
-            },
-            {
-              "pin": "P3_11",
-              "alt": 1
-            },
-            {
-              "pin": "P3_28",
-              "alt": 1
-            },
-            {
-              "pin": "P3_31",
-              "alt": 1
-            },
-            {
-              "pin": "P3_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_8",
-              "alt": 1
-            },
-            {
-              "pin": "P3_9",
-              "alt": 1
             }
           ]
         },
@@ -9783,7 +9699,8 @@
       "name": "LPUART0",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x4009F000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -9829,91 +9746,6 @@
           ]
         },
         {
-          "name": "TRIG",
-          "pins": [
-            {
-              "pin": "P1_0",
-              "alt": 1
-            },
-            {
-              "pin": "P1_1",
-              "alt": 1
-            },
-            {
-              "pin": "P1_31",
-              "alt": 1
-            },
-            {
-              "pin": "P2_0",
-              "alt": 1
-            },
-            {
-              "pin": "P2_1",
-              "alt": 1
-            },
-            {
-              "pin": "P2_13",
-              "alt": 1
-            },
-            {
-              "pin": "P2_17",
-              "alt": 1
-            },
-            {
-              "pin": "P2_2",
-              "alt": 1
-            },
-            {
-              "pin": "P2_20",
-              "alt": 1
-            },
-            {
-              "pin": "P2_21",
-              "alt": 1
-            },
-            {
-              "pin": "P2_3",
-              "alt": 1
-            },
-            {
-              "pin": "P2_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_0",
-              "alt": 1
-            },
-            {
-              "pin": "P3_1",
-              "alt": 1
-            },
-            {
-              "pin": "P3_10",
-              "alt": 1
-            },
-            {
-              "pin": "P3_11",
-              "alt": 1
-            },
-            {
-              "pin": "P3_28",
-              "alt": 1
-            },
-            {
-              "pin": "P3_31",
-              "alt": 1
-            },
-            {
-              "pin": "P3_8",
-              "alt": 1
-            },
-            {
-              "pin": "P3_9",
-              "alt": 1
-            }
-          ]
-        },
-        {
           "name": "TXD",
           "pins": [
             {
@@ -9946,7 +9778,8 @@
       "name": "LPUART1",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A0000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10000,91 +9833,6 @@
           ]
         },
         {
-          "name": "TRIG",
-          "pins": [
-            {
-              "pin": "P1_0",
-              "alt": 1
-            },
-            {
-              "pin": "P1_1",
-              "alt": 1
-            },
-            {
-              "pin": "P1_13",
-              "alt": 1
-            },
-            {
-              "pin": "P1_31",
-              "alt": 1
-            },
-            {
-              "pin": "P1_6",
-              "alt": 1
-            },
-            {
-              "pin": "P2_0",
-              "alt": 1
-            },
-            {
-              "pin": "P2_1",
-              "alt": 1
-            },
-            {
-              "pin": "P2_13",
-              "alt": 1
-            },
-            {
-              "pin": "P2_2",
-              "alt": 1
-            },
-            {
-              "pin": "P2_3",
-              "alt": 1
-            },
-            {
-              "pin": "P2_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_0",
-              "alt": 1
-            },
-            {
-              "pin": "P3_1",
-              "alt": 1
-            },
-            {
-              "pin": "P3_10",
-              "alt": 1
-            },
-            {
-              "pin": "P3_11",
-              "alt": 1
-            },
-            {
-              "pin": "P3_28",
-              "alt": 1
-            },
-            {
-              "pin": "P3_31",
-              "alt": 1
-            },
-            {
-              "pin": "P3_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_8",
-              "alt": 1
-            },
-            {
-              "pin": "P3_9",
-              "alt": 1
-            }
-          ]
-        },
-        {
           "name": "TXD",
           "pins": [
             {
@@ -10102,7 +9850,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART1Rx",
@@ -10121,7 +9868,8 @@
       "name": "LPUART1",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A0000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10179,91 +9927,6 @@
           ]
         },
         {
-          "name": "TRIG",
-          "pins": [
-            {
-              "pin": "P1_0",
-              "alt": 1
-            },
-            {
-              "pin": "P1_1",
-              "alt": 1
-            },
-            {
-              "pin": "P1_31",
-              "alt": 1
-            },
-            {
-              "pin": "P2_0",
-              "alt": 1
-            },
-            {
-              "pin": "P2_1",
-              "alt": 1
-            },
-            {
-              "pin": "P2_13",
-              "alt": 1
-            },
-            {
-              "pin": "P2_17",
-              "alt": 1
-            },
-            {
-              "pin": "P2_2",
-              "alt": 1
-            },
-            {
-              "pin": "P2_20",
-              "alt": 1
-            },
-            {
-              "pin": "P2_21",
-              "alt": 1
-            },
-            {
-              "pin": "P2_3",
-              "alt": 1
-            },
-            {
-              "pin": "P2_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_0",
-              "alt": 1
-            },
-            {
-              "pin": "P3_1",
-              "alt": 1
-            },
-            {
-              "pin": "P3_10",
-              "alt": 1
-            },
-            {
-              "pin": "P3_11",
-              "alt": 1
-            },
-            {
-              "pin": "P3_28",
-              "alt": 1
-            },
-            {
-              "pin": "P3_31",
-              "alt": 1
-            },
-            {
-              "pin": "P3_8",
-              "alt": 1
-            },
-            {
-              "pin": "P3_9",
-              "alt": 1
-            }
-          ]
-        },
-        {
           "name": "TXD",
           "pins": [
             {
@@ -10281,7 +9944,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART1Rx",
@@ -10300,7 +9962,8 @@
       "name": "LPUART2",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A1000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10354,91 +10017,6 @@
           ]
         },
         {
-          "name": "TRIG",
-          "pins": [
-            {
-              "pin": "P1_0",
-              "alt": 1
-            },
-            {
-              "pin": "P1_1",
-              "alt": 1
-            },
-            {
-              "pin": "P1_13",
-              "alt": 1
-            },
-            {
-              "pin": "P1_31",
-              "alt": 1
-            },
-            {
-              "pin": "P1_6",
-              "alt": 1
-            },
-            {
-              "pin": "P2_0",
-              "alt": 1
-            },
-            {
-              "pin": "P2_1",
-              "alt": 1
-            },
-            {
-              "pin": "P2_13",
-              "alt": 1
-            },
-            {
-              "pin": "P2_2",
-              "alt": 1
-            },
-            {
-              "pin": "P2_3",
-              "alt": 1
-            },
-            {
-              "pin": "P2_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_0",
-              "alt": 1
-            },
-            {
-              "pin": "P3_1",
-              "alt": 1
-            },
-            {
-              "pin": "P3_10",
-              "alt": 1
-            },
-            {
-              "pin": "P3_11",
-              "alt": 1
-            },
-            {
-              "pin": "P3_28",
-              "alt": 1
-            },
-            {
-              "pin": "P3_31",
-              "alt": 1
-            },
-            {
-              "pin": "P3_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_8",
-              "alt": 1
-            },
-            {
-              "pin": "P3_9",
-              "alt": 1
-            }
-          ]
-        },
-        {
           "name": "TXD",
           "pins": [
             {
@@ -10460,7 +10038,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART2Rx",
@@ -10479,7 +10056,8 @@
       "name": "LPUART2",
       "gate": {
         "enable": "mrcc_glb_cc0",
-        "reset": "mrcc_glb_rst0"
+        "reset": "mrcc_glb_rst0",
+        "config": "LpuartConfig"
       },
       "address": "0x400A1000",
       "block": "mcx/a/a1/small/LPUART::Lpuart",
@@ -10517,91 +10095,6 @@
           ]
         },
         {
-          "name": "TRIG",
-          "pins": [
-            {
-              "pin": "P1_0",
-              "alt": 1
-            },
-            {
-              "pin": "P1_1",
-              "alt": 1
-            },
-            {
-              "pin": "P1_31",
-              "alt": 1
-            },
-            {
-              "pin": "P2_0",
-              "alt": 1
-            },
-            {
-              "pin": "P2_1",
-              "alt": 1
-            },
-            {
-              "pin": "P2_13",
-              "alt": 1
-            },
-            {
-              "pin": "P2_17",
-              "alt": 1
-            },
-            {
-              "pin": "P2_2",
-              "alt": 1
-            },
-            {
-              "pin": "P2_20",
-              "alt": 1
-            },
-            {
-              "pin": "P2_21",
-              "alt": 1
-            },
-            {
-              "pin": "P2_3",
-              "alt": 1
-            },
-            {
-              "pin": "P2_7",
-              "alt": 1
-            },
-            {
-              "pin": "P3_0",
-              "alt": 1
-            },
-            {
-              "pin": "P3_1",
-              "alt": 1
-            },
-            {
-              "pin": "P3_10",
-              "alt": 1
-            },
-            {
-              "pin": "P3_11",
-              "alt": 1
-            },
-            {
-              "pin": "P3_28",
-              "alt": 1
-            },
-            {
-              "pin": "P3_31",
-              "alt": 1
-            },
-            {
-              "pin": "P3_8",
-              "alt": 1
-            },
-            {
-              "pin": "P3_9",
-              "alt": 1
-            }
-          ]
-        },
-        {
           "name": "TXD",
           "pins": [
             {
@@ -10611,7 +10104,6 @@
           ]
         }
       ],
-      "pac_only": true,
       "dma_muxing": [
         {
           "signal": "LPUART2Rx",
