@@ -105,10 +105,10 @@ fieldset/MatchH:
     description: EVTimer Match Value.
     bit_offset: 0
     bit_size: 10
-# Preserve A's implicit MatchL constructor default rather than filling its gap.
 fieldset/MatchL:
   only_in: '^MCXA.*$'
   description: Local Match Low for CPU.
+  reset_value: 0xffffffff
   fields:
   - name: match_value
     description: EVTimer Match Value.

@@ -255,7 +255,7 @@ fieldset/MrccAdc0Clksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 3
-    enum: MrccAdc0ClkselMux
+    enum: AdcClkselMux
   reset_value: 7
 fieldset/MrccClkoutClkdiv:
   description: CLKOUT clock divider control.
@@ -284,7 +284,7 @@ fieldset/MrccClkoutClksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 3
-    enum: MrccClkoutClkselMux
+    enum: ClkoutClkselMux
   reset_value: 7
 fieldset/MrccCmp0RrClkdiv:
   description: CMP0_RR clock divider control.
@@ -313,7 +313,7 @@ fieldset/MrccCmp0RrClksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 3
-    enum: MrccCmp0RrClkselMux
+    enum: RrClkselMux
   reset_value: 7
 fieldset/MrccCtimer0Clksel:
   description: CTIMER0 clock selection control.
@@ -322,7 +322,7 @@ fieldset/MrccCtimer0Clksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 3
-    enum: MrccCtimer0ClkselMux
+    enum: CtimerClkselMux
   reset_value: 7
 fieldset/MrccDbgTraceClksel:
   description: DBG_TRACE clock selection control.
@@ -331,7 +331,7 @@ fieldset/MrccDbgTraceClksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 2
-    enum: MrccSystickClkselMux
+    enum: SystickClkselMux
   reset_value: 0
 fieldset/MrccFroHfDivClkdiv:
   description: FRO_HF_DIV clock divider control.
@@ -816,7 +816,7 @@ fieldset/MrccLpuart0Clksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 3
-    enum: MrccLpuart0ClkselMux
+    enum: LpuartClkselMux
   reset_value: 7
 fieldset/MrccOstimer0Clksel:
   description: OSTIMER0 clock selection control.
@@ -825,7 +825,7 @@ fieldset/MrccOstimer0Clksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 2
-    enum: MrccOstimer0ClkselMux
+    enum: OstimerClkselMux
   reset_value: 3
 fieldset/MrccSystickClksel:
   description: SYSTICK clock selection control.
@@ -834,7 +834,7 @@ fieldset/MrccSystickClksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 2
-    enum: MrccSystickClkselMux
+    enum: SystickClkselMux
   reset_value: 3
 fieldset/MrccUsb0Clksel:
   description: USB0 clock selection control.
@@ -843,7 +843,7 @@ fieldset/MrccUsb0Clksel:
     description: Functional Clock Mux Select.
     bit_offset: 0
     bit_size: 2
-    enum: MrccUsb0ClkselMux
+    enum: UsbClkselMux
   reset_value: 3
 fieldset/MrccWwdt0Clkdiv:
   description: WWDT0 clock divider control.
@@ -865,7 +865,7 @@ fieldset/MrccWwdt0Clkdiv:
     bit_offset: 31
     bit_size: 1
   reset_value: 0
-enum/MrccAdc0ClkselMux:
+enum/AdcClkselMux:
   bit_size: 3
   variants:
   - name: ClkrootFunc0
@@ -880,7 +880,7 @@ enum/MrccAdc0ClkselMux:
   - name: ClkrootFunc5
     description: CLK_1M.
     value: 5
-enum/MrccClkoutClkselMux:
+enum/ClkoutClkselMux:
   bit_size: 3
   variants:
   - name: Clkroot12m
@@ -898,7 +898,7 @@ enum/MrccClkoutClkselMux:
   - name: ClkrootSlow
     description: clkroot_slow.
     value: 6
-enum/MrccCmp0RrClkselMux:
+enum/RrClkselMux:
   bit_size: 3
   variants:
   - name: ClkrootFunc0
@@ -913,7 +913,7 @@ enum/MrccCmp0RrClkselMux:
   - name: ClkrootFunc5
     description: CLK_1M.
     value: 5
-enum/MrccCtimer0ClkselMux:
+enum/CtimerClkselMux:
   bit_size: 3
   variants:
   - name: ClkrootFunc0
@@ -931,7 +931,7 @@ enum/MrccCtimer0ClkselMux:
   - name: ClkrootFunc5
     description: CLK_1M.
     value: 5
-enum/MrccLpuart0ClkselMux:
+enum/LpuartClkselMux:
   bit_size: 3
   variants:
   - name: ClkrootFunc0
@@ -949,7 +949,7 @@ enum/MrccLpuart0ClkselMux:
   - name: ClkrootFunc5
     description: CLK_1M.
     value: 5
-enum/MrccOstimer0ClkselMux:
+enum/OstimerClkselMux:
   bit_size: 2
   variants:
   - name: Clkroot16k
@@ -958,7 +958,7 @@ enum/MrccOstimer0ClkselMux:
   - name: Clkroot1m
     description: clkroot_1m.
     value: 2
-enum/MrccSystickClkselMux:
+enum/SystickClkselMux:
   bit_size: 2
   variants:
   - name: ClkrootCpu
@@ -970,7 +970,7 @@ enum/MrccSystickClkselMux:
   - name: Clkroot16k
     description: clkroot_16k.
     value: 2
-enum/MrccUsb0ClkselMux:
+enum/UsbClkselMux:
   bit_size: 2
   variants:
   - name: ScgScgFirc48mhzClk
